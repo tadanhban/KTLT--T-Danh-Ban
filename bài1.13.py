@@ -1,4 +1,5 @@
 import cmath # Thư viện cmath (complex math) dùng để xử lý nghiệm phức
+import math # dùng để xử lý 2 nghiệm
 
 print("--- GIẢI PHƯƠNG TRÌNH BẬC HAI: ax^2 + bx + c = 0 ---")
 
@@ -50,3 +51,4 @@ else:
         print(f"Phương trình có 2 nghiệm phức:")
         print(f"x1 = {x1}")
         print(f"x2 = {x2}")
+
